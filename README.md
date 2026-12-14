@@ -16,15 +16,16 @@ I decided to create and share liteAECO for other professionals who, like me, nee
 - Organizational Chart
 - Meetings
 - Responsibility Matrix
-- IFC Coordination and Audit
-- IDS Generator
-- PDF Viewer
+- IFCScope
+- DXFScope
+- PDFScope
 - Contract Obligations
 - Incident RCA
+- IDS Generator
 - IFC Merger / Optimizer
 - IFC Pset Operations (Export, Inject, Delete and Rename)
 - IFC Application Changer and Reposition
-- DXF Editor / Compare
+
 
 ## Support the development
 Making BIM avaliable for free & open-source, you can support the project via:
